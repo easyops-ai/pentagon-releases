@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Hexagon</title>
+    <link>https://raw.githubusercontent.com/easyops-ai/pentagon-releases/main/hexagon/appcast.xml</link>
+    <item>
+      <title>Hexagon 0.1.0-alpha.41</title>
+      <pubDate>Sat, 02 Jan 2027 05:33:17 +0000</pubDate>
+      <sparkle:version>46</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-alpha.41</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>Hexagon 0.1.0-alpha.41 is ready to install.</description>
+      <enclosure url="https://raw.githubusercontent.com/easyops-ai/pentagon-releases/main/hexagon/Hexagon_0.1.0-alpha.41_arm64.zip" type="application/octet-stream" sparkle:edSignature="q9OopRxsYjlkoOZIUt7+zl2Cw/jl3cOOND1BhDUaLtwazioFaDVvfWNdr4NQNSwkCrcpM0vKVyfrdYpazX4yAw==" length="17626698"/>
+    </item>
+  </channel>
+</rss>
